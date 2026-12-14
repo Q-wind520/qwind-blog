@@ -7,3 +7,4 @@ tags: [随记]
 室友突发奇想尝试破解，二人齐力破解成功。
 
 [蓝奏云](https://qwind.lanzouu.com/i11UD3ryauuf)
+[cr1o](https://qwind.lanzouu.com/icM0L4jplksd)
